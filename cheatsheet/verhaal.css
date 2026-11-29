@@ -26,43 +26,49 @@ main.vh { max-width: 860px; }
 
 /* hanger sections */
 .hsec { margin-top: 22px; }
-.hhead { border: 2px solid var(--hc); border-radius: 10px; padding: 6px 10px; background: color-mix(in srgb, var(--hc) 10%, var(--card)); break-inside: avoid; break-after: avoid; }
-.hq { display: flex; gap: 8px; align-items: center; font-size: 1.08em; }
-.hq i { color: var(--muted); font-size: .9em; }
-.hhead p { margin: 4px 0; font-size: .92em; }
-.hhead .hlist { font-weight: 600; }
+.hhead { border: 2px solid var(--hc); border-radius: 10px; padding: 6px 10px; background: color-mix(in srgb, var(--hc) 12%, var(--card)); break-inside: avoid; break-after: avoid; margin-bottom: 8px; }
+.hq { display: flex; gap: 8px; align-items: center; font-size: 1.1em; line-height: 1.25; }
+.hq i { color: var(--muted); font-size: .88em; }
+.hhead p { margin: 4px 0 0; font-size: .92em; }
+.intro { font-size: .95em; border-left: 3px solid var(--accent); padding: 0 12px; margin-top: 16px; }
+.intro h2 { font-size: 1.1em; margin: 0 0 4px; }
+.intro p { margin: 5px 0; }
 
 /* story cards */
-.vc { border: 1px solid var(--line); border-left: 5px solid var(--hc); border-radius: 8px; padding: 6px 12px 8px; margin: 8px 0; background: var(--card); break-inside: avoid; }
+.cards { display: grid; gap: 8px; }
+.kort .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+@media (max-width: 620px) { .kort .cards { grid-template-columns: 1fr; } }
+.vc { border: 1px solid var(--line); border-left: 5px solid var(--hc); border-radius: 8px; padding: 6px 11px 8px; background: var(--card); break-inside: avoid; page-break-inside: avoid; }
 .vc header { line-height: 1.3; }
 .vc .tag { display: inline-block; min-width: 1.4em; text-align: center; font-size: .75em; font-weight: 700; color: #fff; background: var(--hc); border-radius: 999px; padding: 0 5px; margin-right: 6px; vertical-align: 2px; }
 .vc .nm { font-weight: 700; font-size: 1.05em; }
 .vc .full { display: block; color: var(--muted); font-size: .84em; font-style: italic; }
 .vc p { margin: 4px 0; }
 .vc .pb { font-size: .93em; }
-.vc .story p { margin: 5px 0; line-height: 1.5; text-align: left; }
-.vc .story b { color: var(--accent); }
+.vc .short { line-height: 1.45; }
+.vc .short b, .vc .story b { color: var(--accent); }
+.vc .vs { font-size: .92em; background: var(--trap-bg); border-radius: 6px; padding: 3px 8px; }
+.vc .vs span { font-weight: 700; color: var(--trap); }
+.vc .story p { margin: 5px 0; line-height: 1.5; }
 .vc .res { font-size: .93em; }
 .vc .conf { background: var(--trap-bg); border-radius: 6px; padding: 4px 8px; margin: 5px 0; font-size: .9em; }
 .vc .conf > b { color: var(--trap); }
 .vc .exam { font-size: .9em; font-style: italic; border-top: 1px dashed var(--line); padding-top: 4px; }
 .vc .exam span { font-style: normal; font-size: .68em; font-weight: 700; background: var(--accent); color: #fff; border-radius: 4px; padding: 0 4px; margin-right: 6px; }
 
-/* paper: A4 portrait, the map alone on page 1, the cards in two columns */
+/* paper: A4 portrait; page 1 the map; every box starts on a new page; a card is never split over two pages */
 @page { size: A4 portrait; margin: 11mm 10mm; }
 @media print {
   :root { --bg: #fff; --fg: #111; --muted: #555; --card: #fff; --line: #bbb; --accent: #1f5f86; --trap: #a8261b; --trap-bg: #fbe9e7; }
-  body { background: #fff; font-size: 9.2pt; }
+  body { background: #fff; font-size: 9.6pt; }
+  body.lang { font-size: 9.4pt; }
   main.vh { max-width: none; padding: 0; }
   .noprint { display: none !important; }
-  .mappage { break-after: page; }
   .vh h1 { font-size: 15pt; }
   .vmap li { font-size: 8.8pt; }
-  .hsec { margin-top: 10px; }
-  .cards { columns: 2; column-gap: 6mm; column-fill: auto; }
-  .vc { margin: 0 0 3mm; padding: 4px 8px 6px; break-inside: auto; }
-  .vc header, .vc .pb, .vc .conf, .vc .exam, .vc .res { break-inside: avoid; }
-  .vc header { break-after: avoid; }
-  .vc .nm { font-size: 10pt; }
-  .vc .story p { line-height: 1.35; margin: 3px 0; }
+  .hsec, .intro { break-before: page; margin-top: 0; }
+  .intro + .hsec { break-before: auto; margin-top: 12px; }
+  .kort .cards { gap: 3mm; }
+  .lang .vc { margin-bottom: 3mm; }
+  .vc .story p { line-height: 1.38; margin: 3px 0; }
 }
