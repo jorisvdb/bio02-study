@@ -45,7 +45,8 @@
         if (it.exam) html += '<p class="exam"><span>EN</span>' + esc(it.exam) + '</p>';
       } else {
         html += '<p class="short">' + (it.short || '') + '</p>';
-        if (it.vs) html += '<p class="vs"><span>≠</span> ' + it.vs + '</p>';
+        // vs = 'Hier: <this card>. <b>Other</b>: <the other one>.' — both sides named, so it cannot be read the wrong way round
+        if (it.vs) html += '<p class="vs"><span>≠</span> ' + it.vs.replace(/^Hier:/, '<b class="here">Hier:</b>') + '</p>';
       }
       html += '</article>';
     });

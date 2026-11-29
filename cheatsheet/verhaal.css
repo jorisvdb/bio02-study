@@ -49,6 +49,7 @@ main.vh { max-width: 860px; }
 .vc .short b, .vc .story b { color: var(--accent); }
 .vc .vs { font-size: .92em; background: var(--trap-bg); border-radius: 6px; padding: 3px 8px; }
 .vc .vs span { font-weight: 700; color: var(--trap); }
+.vc .vs .here { color: var(--hc); }
 .vc .story p { margin: 5px 0; line-height: 1.5; }
 .vc .res { font-size: .93em; }
 .vc .conf { background: var(--trap-bg); border-radius: 6px; padding: 4px 8px; margin: 5px 0; font-size: .9em; }
