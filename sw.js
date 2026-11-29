@@ -2,7 +2,7 @@
    Stores the whole site on the phone except the animation audio, which is stored the first time it plays.
    Pages come from the phone first (fast, works offline); a new version of the site gets a new VERSION,
    the phone then downloads everything again in the background and uses it from the next start. */
-var VERSION = 'fcea88c7da';
+var VERSION = '2a73e4fe88';
 var CORE = 'bio02-core-' + VERSION;
 var EXTRA = 'bio02-extra';
 var FILES = [
@@ -79,6 +79,16 @@ var FILES = [
 "cheatsheet/process_maps.html",
 "cheatsheet/stories.html",
 "cheatsheet/stories_cards.html",
+"cheatsheet/verhaal.css",
+"cheatsheet/verhaal.js",
+"cheatsheet/verhaal_ch1.html",
+"cheatsheet/verhaal_ch2.html",
+"cheatsheet/verhaal_ch3.html",
+"cheatsheet/verhaal_ch4.html",
+"cheatsheet/verhaal_data_ch1.js",
+"cheatsheet/verhaal_data_ch2.js",
+"cheatsheet/verhaal_data_ch3.js",
+"cheatsheet/verhaal_data_ch4.js",
 "icons/apple-touch-icon.png",
 "icons/icon-192.png",
 "icons/icon-512.png",
