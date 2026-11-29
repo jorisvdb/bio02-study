@@ -1,72 +1,68 @@
-/* Verhalen pages (verhaal_chN.html): map of big questions + one story card per concept. Uses the colour tokens of cs.css. */
-main.vh { max-width: 920px; }
-.vh h1 { margin-bottom: .2em; }
-.vh .big { font-size: 1.1rem; font-weight: 600; margin: .2em 0 0; }
-.vh .bignl { color: var(--muted); margin: 2px 0 10px; font-style: italic; }
-.vh .intro { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 4px 14px; }
-.vh .chs { display: flex; gap: 6px; flex-wrap: wrap; margin: 8px 0; }
-.vh .chs a { padding: 4px 10px; border: 1px solid var(--line); border-radius: 999px; text-decoration: none; color: var(--accent); font-size: .9rem; }
-.vh .chs a.on { background: var(--accent); color: #fff; border-color: var(--accent); }
-.vh h2 { font-size: 1.2rem; margin: 22px 0 8px; }
-.vh .how { font-size: .9rem; color: var(--muted); margin: 4px 0 8px; }
+/* Verhalen pages (verhaal_chN.html): the map of hangers, then per hanger the story cards. Made to print on A4 portrait.
+   Uses the colour tokens of cs.css. */
+main.vh { max-width: 860px; }
+.vh, .vh * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+.vh nav.nav b { font-size: .9em; }
+.vh .how { font-size: .88em; color: var(--muted); margin: 2px 0 10px; }
+.vh h1 { font-size: 1.45em; margin: .2em 0 .1em; }
+.vh .big { font-size: 1.05em; font-weight: 600; margin: .2em 0 0; }
+.vh .bignl { color: var(--muted); margin: 1px 0 10px; font-style: italic; }
+.num { display: inline-flex; align-items: center; justify-content: center; flex: none; width: 1.7em; height: 1.7em; border-radius: 50%;
+  background: var(--hc); color: #fff; font-weight: 700; }
 
 /* the map */
-.vmap { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
-.vmap .center { grid-column: 1 / -1; text-align: center; padding: 10px; border-radius: 10px; border: 2px dashed var(--accent); font-weight: 600; }
-.vmap .box { background: var(--card); border: 1px solid var(--line); border-top: 6px solid var(--hc); border-radius: 10px; padding: 8px 10px; min-width: 0; }
-.vmap .box h3 { margin: 0; font-size: .98rem; }
-.vmap .box h3 a { color: inherit; text-decoration: none; }
-.vmap .box .qnl { font-size: .82rem; color: var(--muted); margin: 1px 0 6px; }
-.vmap .chips { display: flex; flex-wrap: wrap; gap: 4px; }
-.chip { display: inline-block; padding: 3px 8px; border-radius: 999px; font-size: .84rem; text-decoration: none;
-  background: color-mix(in srgb, var(--hc) 14%, var(--card)); color: var(--fg); border: 1px solid color-mix(in srgb, var(--hc) 45%, var(--line)); cursor: pointer; }
-.chip:hover { border-color: var(--hc); }
-.vmap.blank .chip:not(.shown) { color: transparent; text-shadow: none; position: relative; min-width: 46px; }
-.vmap.blank .chip:not(.shown)::after { content: '?'; color: var(--muted); position: absolute; left: 0; right: 0; text-align: center; }
-.vmap.blank .chip.shown { outline: 2px solid var(--hc); }
-.maptools { display: flex; flex-wrap: wrap; gap: 8px; margin: 8px 0; align-items: center; }
-.vh button { font: inherit; padding: 6px 12px; border-radius: 8px; border: 1px solid var(--line); background: var(--card); color: var(--fg); cursor: pointer; }
-.vh button.on { background: var(--accent); color: #fff; border-color: var(--accent); }
-@media (max-width: 620px) { .vmap { grid-template-columns: 1fr; } }
+.vmap { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+.vmap .box { border: 2px solid var(--hc); border-radius: 10px; overflow: hidden; break-inside: avoid; background: var(--card); }
+.vmap .bh { display: flex; gap: 8px; align-items: center; padding: 5px 8px; background: color-mix(in srgb, var(--hc) 14%, var(--card)); line-height: 1.25; }
+.vmap .bh i { color: var(--muted); font-size: .85em; }
+.vmap ul { margin: 4px 0 6px; padding-left: 26px; columns: 2; column-gap: 10px; }
+.vmap li { font-size: .9em; break-inside: avoid; margin: 1px 0; }
+.tks { font-size: .7em; font-weight: 700; letter-spacing: .05em; border: 1px solid var(--line); border-radius: 4px; padding: 0 3px; color: var(--muted); white-space: nowrap; }
+.tricks { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 3px 14px; font-size: .86em; margin: 8px 0; }
+.tk { display: inline-block; min-width: 1.5em; text-align: center; font-weight: 700; border-radius: 5px; padding: 0 4px; margin-right: 4px; background: var(--fg); color: var(--bg); font-size: .8em; }
+.intro { font-size: .93em; border-left: 3px solid var(--accent); padding: 0 10px; margin-top: 10px; }
+.intro p { margin: 5px 0; }
+@media (max-width: 620px) { .vmap, .tricks { grid-template-columns: 1fr; } }
 
-/* tricks legend */
-.tricks { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px 14px; font-size: .88rem; margin: 6px 0; }
-@media (max-width: 620px) { .tricks { grid-template-columns: 1fr; } }
-.tk { display: inline-block; min-width: 1.6em; text-align: center; font-weight: 700; border-radius: 6px; padding: 0 5px; margin-right: 4px;
-  background: var(--fg); color: var(--bg); font-size: .82rem; }
+/* hanger sections */
+.hsec { margin-top: 22px; }
+.hhead { border: 2px solid var(--hc); border-radius: 10px; padding: 6px 10px; background: color-mix(in srgb, var(--hc) 10%, var(--card)); break-inside: avoid; break-after: avoid; }
+.hq { display: flex; gap: 8px; align-items: center; font-size: 1.08em; }
+.hq i { color: var(--muted); font-size: .9em; }
+.hhead p { margin: 4px 0; font-size: .92em; }
+.hhead .hlist { font-weight: 600; }
 
-/* hanger sections and cards */
-.hsec { margin-top: 26px; scroll-margin-top: 8px; }
-.hhead { border-left: 8px solid var(--hc); padding: 4px 10px; background: color-mix(in srgb, var(--hc) 10%, var(--card)); border-radius: 6px; }
-.hhead h2 { margin: 0; font-size: 1.12rem; }
-.hhead .qnl { color: var(--muted); font-style: italic; font-size: .9rem; }
-.hhead p { margin: 4px 0; font-size: .92rem; }
-details.vc { background: var(--card); border: 1px solid var(--line); border-left: 5px solid var(--hc); border-radius: 10px; margin: 8px 0; scroll-margin-top: 8px; }
-details.vc > summary { list-style: none; cursor: pointer; padding: 9px 12px; }
-details.vc > summary::-webkit-details-marker { display: none; }
-details.vc > summary::before { content: '▸'; display: inline-block; width: 1em; color: var(--hc); transition: transform .15s; }
-details.vc[open] > summary::before { transform: rotate(90deg); }
-details.vc .nm { font-weight: 700; font-size: 1.02rem; }
-details.vc .full { color: var(--muted); font-size: .85rem; }
-details.vc .pb { display: block; margin: 2px 0 0 1em; font-size: .92rem; }
-.vbody { padding: 0 14px 12px 14px; }
-.vbody .lab { font-size: .76rem; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); margin: 10px 0 2px; font-weight: 700; }
-.vbody .story p { margin: 6px 0; line-height: 1.55; }
-.vbody .story b, .vbody b { color: var(--accent); }
-.vbody .conf { background: var(--trap-bg); border-radius: 8px; padding: 6px 10px; margin: 4px 0; font-size: .93rem; }
-.vbody .conf a { color: var(--trap); font-weight: 700; }
-.vbody .exam { border: 1px dashed var(--accent); border-radius: 8px; padding: 6px 10px; font-size: .93rem; }
-.vbody .exam::before { content: 'EN'; font-size: .7rem; font-weight: 700; background: var(--accent); color: #fff; border-radius: 4px; padding: 0 4px; margin-right: 6px; }
-.vbody .more { display: inline-block; margin-top: 8px; font-size: .88rem; color: var(--accent); }
-.htag { display: inline-block; font-size: .74rem; font-weight: 700; color: #fff; background: var(--hc); padding: 1px 7px; border-radius: 999px; vertical-align: middle; }
+/* story cards */
+.vc { border: 1px solid var(--line); border-left: 5px solid var(--hc); border-radius: 8px; padding: 6px 12px 8px; margin: 8px 0; background: var(--card); break-inside: avoid; }
+.vc header { line-height: 1.3; }
+.vc .tag { display: inline-block; min-width: 1.4em; text-align: center; font-size: .75em; font-weight: 700; color: #fff; background: var(--hc); border-radius: 999px; padding: 0 5px; margin-right: 6px; vertical-align: 2px; }
+.vc .nm { font-weight: 700; font-size: 1.05em; }
+.vc .full { display: block; color: var(--muted); font-size: .84em; font-style: italic; }
+.vc p { margin: 4px 0; }
+.vc .pb { font-size: .93em; }
+.vc .story p { margin: 5px 0; line-height: 1.5; text-align: left; }
+.vc .story b { color: var(--accent); }
+.vc .res { font-size: .93em; }
+.vc .conf { background: var(--trap-bg); border-radius: 6px; padding: 4px 8px; margin: 5px 0; font-size: .9em; }
+.vc .conf > b { color: var(--trap); }
+.vc .exam { font-size: .9em; font-style: italic; border-top: 1px dashed var(--line); padding-top: 4px; }
+.vc .exam span { font-style: normal; font-size: .68em; font-weight: 700; background: var(--accent); color: #fff; border-radius: 4px; padding: 0 4px; margin-right: 6px; }
 
-/* practice */
-.pq { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; margin: 8px 0; }
-.pq .q { margin: 0 0 6px; }
-.pq .ans { display: none; margin-top: 6px; padding-top: 6px; border-top: 1px dashed var(--line); }
-.pq.open .ans { display: block; }
-.pq .ans .a { font-weight: 700; color: var(--accent); }
-.pq .ans a { color: var(--accent); }
-.top { position: fixed; right: 14px; bottom: 14px; width: 42px; height: 42px; border-radius: 50%; background: var(--accent); color: #fff;
-  display: flex; align-items: center; justify-content: center; text-decoration: none; font-size: 1.2rem; box-shadow: 0 2px 8px rgba(0,0,0,.25); }
-@media print { .maptools, .top, .chs, nav.nav, .practice { display: none !important; } details.vc { break-inside: avoid; } }
+/* paper: A4 portrait, the map alone on page 1, the cards in two columns */
+@page { size: A4 portrait; margin: 11mm 10mm; }
+@media print {
+  :root { --bg: #fff; --fg: #111; --muted: #555; --card: #fff; --line: #bbb; --accent: #1f5f86; --trap: #a8261b; --trap-bg: #fbe9e7; }
+  body { background: #fff; font-size: 9.2pt; }
+  main.vh { max-width: none; padding: 0; }
+  .noprint { display: none !important; }
+  .mappage { break-after: page; }
+  .vh h1 { font-size: 15pt; }
+  .vmap li { font-size: 8.8pt; }
+  .hsec { margin-top: 10px; }
+  .cards { columns: 2; column-gap: 6mm; column-fill: auto; }
+  .vc { margin: 0 0 3mm; padding: 4px 8px 6px; break-inside: auto; }
+  .vc header, .vc .pb, .vc .conf, .vc .exam, .vc .res { break-inside: avoid; }
+  .vc header { break-after: avoid; }
+  .vc .nm { font-size: 10pt; }
+  .vc .story p { line-height: 1.35; margin: 3px 0; }
+}
