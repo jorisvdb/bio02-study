@@ -549,8 +549,8 @@ from a <strong>white</strong> mouse, growing in culture, and a <strong>targeting
   <li><strong>Inject</strong> these ES cells into a <strong>blastocyst</strong> of a <strong>black</strong> mouse. (A blastocyst is a very early embryo, a hollow ball of a few hundred cells.) The injected ES cells join the embryo's own cells and contribute to the tissues of the animal that develops.</li>
   <li><strong>Implant</strong> the blastocyst in the uterus of a surrogate black female mouse (a surrogate = a stand-in mother).</li>
   <li><strong>Chimeric pups</strong> are born: mice with a <strong>mixed black-and-white coat</strong>, because some skin patches came from the black embryo and some from the white engineered ES cells. (Chimera: a creature made of parts of different animals, from Greek mythology. The mother's own, untouched blastocysts simply give black mice.)</li>
-  <li><strong>Backcross</strong> the chimeras to black mice. If the engineered ES cells also contributed to the <strong>germ line</strong> (the cells that make eggs and sperm), some pups are white: they inherited the ES-cell genome, with one knocked-out copy (heterozygous).</li>
-  <li><strong>Cross</strong> these heterozygous mice with each other: a quarter of their pups are <strong>homozygous</strong>, with both copies knocked out in every cell. These are the knockout mice.</li>
+  <li><strong>Backcross</strong> the chimeras to black mice, to find the chimeras in which the engineered ES cells also formed the <strong>germ line</strong> (the cells that make eggs and sperm). Only those can pass the knockout on.</li>
+  <li><strong>Cross</strong> these germ-line chimeras with each other. Pups that got an ES-cell egg and an ES-cell sperm come entirely from the ES cells: they have a <strong>white coat</strong>. Each ES cell had one knocked-out copy (+/−), so among these white pups one in four is <strong>homozygous</strong> (−/−), with both copies knocked out in every cell. These are the knockout mice.</li>
 </ol>
 
 <figure>
@@ -579,16 +579,15 @@ from a <strong>white</strong> mouse, growing in culture, and a <strong>targeting
     <text x="470" y="130" class="txt small bold">5–6 · surrogate</text><text x="470" y="144" class="txt small bold">mother, chimeric</text><text x="470" y="158" class="txt small bold">pup (patchy coat)</text>
     <path d="M508,80 L540,80" class="path accent" marker-end="url(#ar3)"/>
     <!-- 7 backcross -->
-    <ellipse cx="590" cy="80" rx="26" ry="16" class="mouse white"/>
-    <text x="590" y="84" class="txt small">+/−</text>
-    <text x="590" y="130" class="txt small bold">7 · backcross</text><text x="590" y="144" class="txt small bold">to black: white</text><text x="590" y="158" class="txt small bold">pups = germ line</text>
-    <text x="590" y="172" class="txt small muted">hit, heterozygous</text>
+    <ellipse cx="590" cy="80" rx="26" ry="16" class="mouse black"/>
+    <ellipse cx="582" cy="76" rx="8" ry="7" class="mouse white"/><ellipse cx="600" cy="85" rx="6" ry="5" class="mouse white"/>
+    <text x="590" y="130" class="txt small bold">7 · backcross to</text><text x="590" y="144" class="txt small bold">black: find chimeras</text><text x="590" y="158" class="txt small bold">with ES germ line</text>
     <path d="M626,80 L658,80" class="path accent" marker-end="url(#ar3)"/>
     <!-- 8 homozygous -->
     <ellipse cx="710" cy="80" rx="26" ry="16" class="mouse white"/>
     <text x="710" y="84" class="txt small">−/−</text>
-    <text x="710" y="130" class="txt small bold">8 · cross +/− mice:</text><text x="710" y="144" class="txt small bold">1 in 4 is −/−</text>
-    <text x="710" y="158" class="txt small muted">= knockout mouse</text>
+    <text x="710" y="130" class="txt small bold">8 · cross them:</text><text x="710" y="144" class="txt small bold">white pups, 1 in 4</text><text x="710" y="158" class="txt small bold">is −/−</text>
+    <text x="710" y="172" class="txt small muted">= knockout mouse</text>
     <text x="440" y="200" class="txt muted">white coat = from the engineered ES cells · black coat = from the host embryo · green = the replaced gene (G418 marker)</text>
     <text x="440" y="222" class="txt muted">+/− = one copy knocked out, −/− = both copies knocked out</text>
   </svg>
@@ -684,24 +683,24 @@ from a <strong>white</strong> mouse, growing in culture, and a <strong>targeting
       <text x="765" y="134" class="txt small">×</text>
       <ellipse cx="800" cy="130" rx="16" ry="8" class="mouse black"/><circle cx="817" cy="127" r="5" class="mouse black"/>
       <path d="M765,142 L765,160" class="path accent" marker-end="url(#arKo)"/>
-      <ellipse cx="720" cy="178" rx="12" ry="6" class="mouse black"/><ellipse cx="750" cy="178" rx="12" ry="6" class="mouse black"/><ellipse cx="780" cy="178" rx="12" ry="6" class="mouse black"/><ellipse cx="812" cy="178" rx="12" ry="6" class="mouse white"/>
-      <text x="812" y="198" class="txt small" style="fill:var(--c-Cl)">+/−</text>
-      <text x="440" y="310" class="lbl txt small">cross the chimera with a black mouse. If the ES cells also made its germ cells (eggs or sperm), some pups are white: they carry the ES-cell genome</text>
+      <ellipse cx="720" cy="178" rx="12" ry="6" class="mouse black"/><ellipse cx="750" cy="178" rx="12" ry="6" class="mouse black"/><ellipse cx="780" cy="178" rx="12" ry="6" class="mouse black"/><ellipse cx="812" cy="178" rx="12" ry="6" class="mouse black"/>
+      <text x="812" y="198" class="txt small" style="fill:var(--c-Cl)">ES?</text>
+      <text x="440" y="310" class="lbl txt small">cross the chimera with a black mouse, to find out whether the ES cells also made its germ cells (eggs or sperm)</text>
     </g>
 
     <!-- 9 heterozygous -->
     <g data-step="9">
-      <text x="750" y="212" class="txt small muted">white pup = germ line hit:</text>
-      <text x="750" y="224" class="txt small muted">one copy knocked out (+/−)</text>
-      <text x="440" y="310" class="lbl txt small">a white pup has one knocked-out copy and one normal copy of the gene in every cell: heterozygous, written +/− (plus = normal copy, minus = knocked-out copy)</text>
+      <text x="750" y="212" class="txt small muted">ES cells in the germ line:</text>
+      <text x="750" y="224" class="txt small muted">a germ-line chimera</text>
+      <text x="440" y="310" class="lbl txt small">only chimeras whose germ cells came (partly) from the ES cells are kept: they can pass on the engineered genome, with its one knocked-out copy (+/−)</text>
     </g>
 
     <!-- 10 cross heterozygotes -->
     <g data-step="10">
-      <text x="585" y="212" class="txt small">8 · +/− × +/−</text>
+      <text x="585" y="212" class="txt small">8 · chimera × chimera</text>
       <ellipse cx="520" cy="236" rx="12" ry="6" class="mouse white"/><ellipse cx="552" cy="236" rx="12" ry="6" class="mouse white"/><ellipse cx="584" cy="236" rx="12" ry="6" class="mouse white"/><ellipse cx="616" cy="236" rx="12" ry="6" class="mouse white" style="stroke:var(--c-O);stroke-width:2.5"/>
       <text x="520" y="256" class="txt small muted">+/+</text><text x="552" y="256" class="txt small muted">+/−</text><text x="584" y="256" class="txt small muted">+/−</text><text x="616" y="256" class="txt small" style="fill:var(--c-O)">−/−</text>
-      <text x="440" y="310" class="lbl txt small">cross two heterozygous mice with each other: one in four of their pups inherits a knocked-out copy from both parents</text>
+      <text x="440" y="310" class="lbl txt small">cross two germ-line chimeras: pups made from two ES-cell gametes are white; one in four of them gets a knocked-out copy from both parents</text>
     </g>
 
     <!-- 11 the knockout mouse -->
@@ -737,14 +736,14 @@ from a <strong>white</strong> mouse, growing in culture, and a <strong>targeting
       en: "The pup that is born is a chimera: an animal made of cells of two origins (the name comes from a monster of Greek mythology built from several animals). Its coat has black patches from the host embryo and white patches from the ES cells. The patches prove, by eye, that the engineered cells became part of the body.",
       nl: "Het jong dat geboren wordt, is een chimeer: een dier uit cellen van twee oorsprongen (de naam komt van een monster uit de Griekse mythologie, samengesteld uit verschillende dieren). Zijn vacht heeft zwarte vlekken van het gastembryo en witte vlekken van de ES-cellen. De vlekken bewijzen, met het blote oog, dat de bewerkte cellen deel van het lichaam werden." },
     { t: "8 · Backcross to a black mouse",
-      en: "A chimera is crossed with a normal black mouse. If the ES cells also contributed to the chimera's germ line (the cells that make its eggs or sperm), some of its gametes carry the ES-cell genome, and some pups are born white. A white pup inherited the engineered genome; black pups came from the host embryo's germ cells.",
-      nl: "Een chimeer wordt gekruist met een gewone zwarte muis. Als de ES-cellen ook bijdroegen aan de kiembaan van de chimeer (de cellen die eicellen of zaadcellen maken), dragen sommige gameten het ES-celgenoom, en worden sommige jongen wit geboren. Een wit jong erfde het bewerkte genoom; zwarte jongen komen van de kiemcellen van het gastembryo." },
-    { t: "9 · The white pups are heterozygous (+/−)",
-      en: "Every cell of a white pup has one knocked-out copy of the gene (from the ES cell) and one normal copy (from the black parent). This is written +/−: plus for the normal copy, minus for the knocked-out one. Heterozygous means the two copies differ. With one good copy the gene still works.",
-      nl: "Elke cel van een wit jong heeft één uitgeschakelde kopie van het gen (van de ES-cel) en één normale kopie (van de zwarte ouder). Dat schrijf je +/−: plus voor de normale kopie, min voor de uitgeschakelde. Heterozygoot betekent dat de twee kopieën verschillen. Met één goede kopie werkt het gen nog." },
-    { t: "10 · Cross two heterozygotes",
-      en: "Two +/− mice are crossed with each other. Each parent gives either its plus or its minus copy, so the pups are +/+, +/− or −/−, in the ratio 1 : 2 : 1. One in four pups receives a knocked-out copy from both parents.",
-      nl: "Twee +/−-muizen worden onderling gekruist. Elke ouder geeft ofwel zijn plus- ofwel zijn min-kopie door, dus de jongen zijn +/+, +/− of −/−, in de verhouding 1 : 2 : 1. Eén op vier jongen krijgt van beide ouders een uitgeschakelde kopie." },
+      en: "A chimera is crossed with a normal black mouse. The goal is to find out whether the ES cells also contributed to the chimera's germ line (the cells that make its eggs or sperm). Only if they did can the engineered genome be passed on; a chimera whose germ cells all come from the black host embryo is useless.",
+      nl: "Een chimeer wordt gekruist met een gewone zwarte muis. Het doel is te weten of de ES-cellen ook bijdroegen aan de kiembaan van de chimeer (de cellen die eicellen of zaadcellen maken). Alleen dan kan het bewerkte genoom doorgegeven worden; een chimeer waarvan alle kiemcellen van het zwarte gastembryo komen, is nutteloos." },
+    { t: "9 · Keep the germ-line chimeras",
+      en: "The chimeras whose germ cells came (partly) from the ES cells are kept. Remember that each engineered ES cell has one knocked-out copy of the gene and one normal copy. This is written +/−: plus for the normal copy, minus for the knocked-out one (heterozygous: the two copies differ). So half of the ES-cell gametes carry the minus copy.",
+      nl: "De chimeren waarvan de kiemcellen (deels) van de ES-cellen komen, worden bijgehouden. Onthoud dat elke bewerkte ES-cel één uitgeschakelde en één normale kopie van het gen heeft. Dat schrijf je +/−: plus voor de normale kopie, min voor de uitgeschakelde (heterozygoot: de twee kopieën verschillen). De helft van de ES-celgameten draagt dus de min-kopie." },
+    { t: "10 · Cross the germ-line chimeras with each other",
+      en: "Two germ-line chimeras are crossed. A pup that gets an ES-cell egg and an ES-cell sperm comes entirely from the ES cells: it has a white coat. Each ES-cell gamete carries either the plus or the minus copy, so the white pups are +/+, +/− or −/−, in the ratio 1 : 2 : 1. One in four receives a knocked-out copy from both parents.",
+      nl: "Twee kiembaan-chimeren worden gekruist. Een jong dat een ES-cel-eicel en een ES-cel-zaadcel krijgt, komt volledig uit de ES-cellen: het heeft een witte vacht. Elke ES-celgameet draagt ofwel de plus- ofwel de min-kopie, dus de witte jongen zijn +/+, +/− of −/−, in de verhouding 1 : 2 : 1. Eén op vier krijgt van beide ouders een uitgeschakelde kopie." },
     { t: "11 · The knockout mouse",
       en: "The −/− pup is the knockout mouse: no working copy of the gene in any cell of its body, and the change is heritable. Now the question of reverse genetics can be answered: what goes wrong in a mammal that lacks this gene? Chapter 2 uses such mice to test cancer genes.",
       nl: "Het −/−-jong is de knock-out muis: geen werkende kopie van het gen in geen enkele cel van zijn lichaam, en de verandering is erfelijk. Nu kan de vraag van reverse genetics beantwoord worden: wat gaat er mis bij een zoogdier dat dit gen mist? Hoofdstuk 2 gebruikt zulke muizen om kankergenen te testen." }
@@ -755,22 +754,22 @@ from a <strong>white</strong> mouse, growing in culture, and a <strong>targeting
 
 <div class="callout key"><span class="tag">Why two coat colours</span>
 <p>The ES cells come from a white mouse and the host blastocyst from a black mouse. A pup with <strong>patches of both colours</strong> proves that the engineered ES cells
-contributed to its body (a chimera). A <strong>white pup</strong> from a chimera crossed to a black mouse proves that the ES cells also made its <strong>germ cells</strong>: only then is the
+contributed to its body (a chimera). A <strong>white pup</strong> from two chimeras crossed with each other came entirely from the ES cells, so it proves that the ES cells also made <strong>germ cells</strong>: only then is the
 knockout heritable. Coat colour is simply a visible marker; the knockout gene itself is invisible.</p></div>
 
 <table class="cmp">
   <tr><td>principle</td><td>homologous recombination replaces the gene by a marker in ES cells; the ES cells grow into part of a mouse, including its germ line</td></tr>
   <tr><td>what you need</td><td>ES cells (white mouse), a targeting vector with G418 resistance between matching ends, black-mouse blastocysts, surrogate mothers, breeding</td></tr>
-  <tr><td>steps</td><td>ES cells → vector in → select on G418 → inject into blastocyst → implant → chimeras → backcross (heterozygous) → cross (homozygous knockout)</td></tr>
+  <tr><td>steps</td><td>ES cells → vector in → select on G418 → inject into blastocyst → implant → chimeras → backcross (find germ-line chimeras) → cross chimeras with each other (white pups; 1 in 4 homozygous knockout)</td></tr>
   <tr><td>used for</td><td>the ultimate test of what a gene does in a mammal; disease models (chapter 2: transgenic and knockout mice for cancer genes)</td></tr>
-  <tr><td>trap</td><td>a chimera is not yet a knockout: its own germ cells may be from the black embryo; only after two generations of crossing do you have homozygous knockouts in every cell</td></tr>
+  <tr><td>trap</td><td>a chimera is not yet a knockout: its own germ cells may be from the black embryo; only after the crosses do you have homozygous knockouts in every cell</td></tr>
 </table>
 
 <div class="callout nl"><span class="tag">Samenvatting</span>
 <p><strong>Knock-out muis</strong>: in <strong>ES-cellen</strong> van een witte muis vervangt <strong>homologe recombinatie</strong> het gen door een G418-resistentiegen (targeting vector);
 selectie op G418; de ES-cellen worden in een <strong>blastocyst</strong> (vroeg embryo, holle bal van enkele honderden cellen) van een zwarte muis gespoten en in een draagmoeder
-geplaatst. De jongen zijn <strong>chimeren</strong> (zwart-wit gevlekt). Terugkruisen met zwart: witte jongen = de ES-cellen zaten ook in de kiembaan, heterozygoot. Heterozygoten
-onderling kruisen → 1 op 4 <strong>homozygoot</strong>: beide kopieën uit, in elke cel = de knock-out muis.</p></div>
+geplaatst. De jongen zijn <strong>chimeren</strong> (zwart-wit gevlekt). Terugkruisen met zwart: vinden bij welke chimeren de ES-cellen ook in de kiembaan zitten. Die chimeren
+onderling kruisen → witte jongen, volledig uit de ES-cellen; 1 op 4 is <strong>homozygoot</strong>: beide kopieën uit, in elke cel = de knock-out muis.</p></div>
 
 <!-- ============================================================ -->
 <h2>5. The three methods side by side</h2>
@@ -888,13 +887,13 @@ knock-out muis is de enige die een heel dier met het defect in <strong>elke cel<
   <dd>Correcting genes in cystic fibrosis, sickle cell anemia or some forms of blindness; CAR-T cells against cancer; pest- and drought-resistant crops; mosquitoes that cannot transmit malaria. Concern: editing human embryos and making changes that are passed on to future generations.</dd>
 
   <dt>Why are the ES cells and the blastocyst taken from mice of different coat colours?</dt>
-  <dd>So that the contribution of the engineered ES cells can be seen by eye: a patchy chimera shows the ES cells joined the body; a white pup from a chimera crossed to a black mouse shows the ES cells also made germ cells, so the knockout is heritable.</dd>
+  <dd>So that the contribution of the engineered ES cells can be seen by eye: a patchy chimera shows the ES cells joined the body; a white pup from two chimeras crossed with each other came entirely from the ES cells, so the ES cells also made germ cells and the knockout is heritable.</dd>
 
   <dt>What does the targeting vector do, and how are the right ES cells found?</dt>
   <dd>By homologous recombination its matching ends line up with the genome and the gene of interest is replaced by a G418-resistance gene. Growing the cells in G418 kills all cells without the marker; the survivors are grown as a pure population.</dd>
 
   <dt>A chimeric mouse is born. Is it a knockout mouse?</dt>
-  <dd>No. Only some of its cells carry the knockout, and maybe not its germ cells. It is backcrossed to a black mouse; white pups are heterozygous (one copy knocked out). Crossing heterozygotes gives homozygous pups with both copies knocked out in every cell: those are the knockout mice.</dd>
+  <dd>No. Only some of its cells carry the knockout, and maybe not its germ cells. It is backcrossed to a black mouse to find the chimeras whose germ line comes from the ES cells. Crossing those chimeras with each other gives white pups made entirely from the ES cells; one in four has both copies knocked out in every cell: those are the knockout mice.</dd>
 
   <dt>What is the difference between NHEJ and homologous recombination?</dt>
   <dd>NHEJ glues the two broken ends directly together, without a model, so letters are often lost or added. Homologous recombination uses a matching DNA sequence (the intact copy, or a supplied template) as a model, so the repair is exact.</dd>
@@ -912,7 +911,7 @@ knock-out muis is de enige die een heel dier met het defect in <strong>elke cel<
   <li><strong>Two guides</strong> → large deletion or rearrangement.</li>
   <li>Applications: cystic fibrosis, sickle cell, blindness, <strong>CAR-T</strong>, crops, malaria mosquitoes. Ethics: <strong>embryos, heritable changes</strong>.</li>
   <li><strong>Knockout mouse</strong>: white-mouse <strong>ES cells</strong> + <strong>targeting vector</strong> (gene → <strong>G418</strong> marker) by <strong>homologous recombination</strong> → select → inject into black <strong>blastocyst</strong> → surrogate mother.</li>
-  <li><strong>Chimera</strong> = patchy coat; <strong>backcross</strong> to black → white pups = germ line, <strong>heterozygous</strong>; cross them → <strong>homozygous</strong> knockout (1 in 4).</li>
+  <li><strong>Chimera</strong> = patchy coat; <strong>backcross</strong> to black → find the chimeras with ES cells in the germ line; cross those with each other → white pups, 1 in 4 <strong>homozygous</strong> knockout.</li>
   <li>Coat colour is only a <strong>visible marker</strong> for which cells came from the ES cells.</li>
   <li>None of these methods is <strong>100 % accurate</strong>.</li>
 </ul></div>
@@ -946,8 +945,8 @@ knock-out muis is de enige die een heel dier met het defect in <strong>elke cel<
     <details><summary>Answer</summary><div class="ans"><p><strong>Selection.</strong> G418 kills mammalian cells; only ES cells in which the targeting vector was incorporated (bringing the resistance gene in place of the gene of interest) survive, so you get a pure population of correctly targeted cells.</p></div></details></li>
   <li>A pup from the surrogate mother is entirely black. What do you conclude?
     <details><summary>Answer</summary><div class="ans"><p>The engineered white-mouse ES cells did <strong>not contribute</strong> to that pup (or it came from one of the mother's own, uninjected blastocysts). Only patchy, chimeric pups are useful.</p></div></details></li>
-  <li>A chimera is crossed to a black mouse and some pups are white. Are those white pups knockouts?
-    <details><summary>Answer</summary><div class="ans"><p>Not yet. They are <strong>heterozygous</strong>: one knocked-out copy (from the ES-cell germ line) and one normal copy (from the black parent). Crossing two such mice gives <strong>homozygous</strong> knockouts in a quarter of the pups.</p></div></details></li>
+  <li>Two germ-line chimeras are crossed and some pups are white. Are all those white pups knockouts?
+    <details><summary>Answer</summary><div class="ans"><p>No. A white pup came entirely from the ES cells, but each ES cell had only one knocked-out copy (+/−). So the white pups are +/+, +/− (<strong>heterozygous</strong>) or −/− in the ratio 1 : 2 : 1: only one in four is the <strong>homozygous</strong> knockout.</p></div></details></li>
   <li>Which method changes the genome in every cell of a whole animal?
     <ul class="opts"><li data-l="a">synthetic siRNA</li><li data-l="b">knockout mouse via ES cells</li><li data-l="c">a cDNA library</li><li data-l="d">a plasmid with the gene</li></ul>
     <details><summary>Answer</summary><div class="ans"><p><strong>b.</strong> Because the change is made in ES cells that go on to form the germ line, the offspring carry it in every cell. siRNA only knocks down mRNA in the treated cells; a library or plasmid does not touch the genome.</p></div></details></li>
